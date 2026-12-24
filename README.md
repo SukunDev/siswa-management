@@ -54,7 +54,7 @@ npm install
 
 ### Backend
 
-Edit file `.env` di direktori `backend` sesuai dengan konfigurasi Anda:
+Salin `backend/.env.example` menjadi `backend/.env`, lalu edit sesuai dengan konfigurasi Anda:
 
 ```
 PORT=5000
@@ -70,7 +70,7 @@ JWT_SECRET=<secret-code>
 
 ### Frontend
 
-Edit file `.env.local` di direktori `frontend`:
+Salin `frontend/.env.example` menjadi `frontend/.env.local`, lalu edit:
 
 ```
 NEXT_PUBLIC_REST_API_URL="http://localhost:5000"
